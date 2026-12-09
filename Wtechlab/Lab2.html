@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aali Rahman - Computer Science and AI/ML Student">
+    <title>Aali Rahman | Resume</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f8;
+            color: #252525;
+            line-height: 1.6;
+        }
+
+        .resume {
+            max-width: 1050px;
+            margin: 35px auto;
+            background: white;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        /* HEADER */
+
+        .header {
+            background: #292044;
+            color: white;
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .profile {
+            width: 125px;
+            height: 125px;
+            border-radius: 50%;
+            border: 3px solid white;
+            background: #7561a3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 42px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .header h1 {
+            font-size: 34px;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .header h3 {
+            font-size: 17px;
+            font-weight: normal;
+            color: #d8c9ff;
+        }
+
+        .header p {
+            margin-top: 12px;
+            font-size: 14px;
+            color: #eeeeee;
+        }
+
+        /* MAIN CONTENT */
+
+        .content {
+            display: grid;
+            grid-template-columns: 30% 70%;
+            padding: 30px;
+        }
+
+        .left-content {
+            padding: 10px 25px 10px 10px;
+            border-right: 2px solid #ddd4f5;
+        }
+
+        .right-content {
+            padding: 10px 20px 10px 30px;
+        }
+
+        h2 {
+            color: #514080;
+            font-size: 19px;
+            margin: 20px 0 12px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #e8e1f5;
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        h3 {
+            font-size: 15px;
+            color: #292044;
+            margin-top: 12px;
+        }
+
+        p, li {
+            font-size: 13.5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        a {
+            color: #6550a0;
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact p {
+            margin-bottom: 10px;
+            overflow-wrap: anywhere;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #eee9f8;
+            color: #514080;
+            padding: 4px 9px;
+            margin: 3px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        .experience-item,
+        .project-item {
+            margin-bottom: 17px;
+        }
+
+        .date {
+            color: #777;
+            font-size: 12px;
+            font-style: italic;
+        }
+
+        .role {
+            color: #514080;
+            font-weight: bold;
+        }
+
+        .education-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .education-table th,
+        .education-table td {
+            border: 1px solid #e2ddec;
+            padding: 10px;
+            text-align: left;
+            font-size: 12.5px;
+        }
+
+        .education-table th {
+            background: #514080;
+            color: white;
+        }
+
+        .footer {
+            background: #292044;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+        }
+
+        @media(max-width: 700px) {
+
+            .resume {
+                margin: 0;
+            }
+
+            .header {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px 15px;
+            }
+
+            .header h1 {
+                font-size: 27px;
+            }
+
+            .content {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+
+            .left-content {
+                border-right: none;
+                border-bottom: 2px solid #ddd4f5;
+                padding: 10px 5px 25px;
+            }
+
+            .right-content {
+                padding: 25px 5px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .resume {
+                margin: 0;
+                box-shadow: none;
+            }
+
+            a {
+                color: inherit;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="profile">AR</div>
+
+        <div>
+            <h1>Md Aali Rahman</h1>
+
+            <h3>
+                Computer Science & Engineering
+                | Artificial Intelligence & Machine Learning
+            </h3>
+
+            <p>
+                Woxsen University | Hyderabad, India
+            </p>
+        </div>
+
+    </header>
+
+
+    <div class="content">
+
+        <!-- LEFT SECTION -->
+
+        <aside class="left-content">
+
+            <h2>Contact</h2>
+
+            <div class="contact">
+
+                <p>
+                    <strong>Email</strong><br>
+                    <a href="mailto:aalirnc@gmail.com">
+                        aalirnc@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <strong>LinkedIn</strong><br>
+                    <a href="https://linkedin.com/in/aalirahman" target="_blank">
+                        linkedin.com/in/aalirahman
+                    </a>
+                </p>
+
+                <p>
+                    <strong>GitHub</strong><br>
+                    <a href="https://github.com/aali2k7" target="_blank">
+                        github.com/aali2k7
+                    </a>
+                </p>
+
+            </div>
+
+
+            <h2>Technical Skills</h2>
+
+            <div>
+                <span class="tag">Python</span>
+                <span class="tag">Java</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">React</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">SQL</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Git</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Rust</span>
+            </div>
+
+
+            <h2>Areas of Interest</h2>
+
+            <ul>
+                <li>Artificial Intelligence & Machine Learning</li>
+                <li>Full-Stack Development</li>
+                <li>Product Development</li>
+                <li>Open Source</li>
+                <li>AI Research</li>
+                <li>Technology Consulting</li>
+            </ul>
+
+
+            <h2>Languages</h2>
+
+            <ul>
+                <li>English</li>
+                <li>Hindi</li>
+            </ul>
+
+        </aside>
+
+
+        <!-- RIGHT SECTION -->
+
+        <main class="right-content">
+
+
+            <!-- PROFILE -->
+
+            <h2>Professional Summary</h2>
+
+            <p>
+                Computer Science and Engineering student specializing in
+                Artificial Intelligence and Machine Learning at Woxsen
+                University. Interested in building intelligent, practical
+                technology products by combining software engineering,
+                AI research and product thinking. Actively involved in
+                research, student leadership, open-source development
+                and technology-driven initiatives.
+            </p>
+
+
+            <!-- EDUCATION -->
+
+            <h2>Education</h2>
+
+            <table class="education-table">
+
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Duration</th>
+                </tr>
+
+                <tr>
+                    <td>B.Tech CSE (AI & ML)</td>
+                    <td>Woxsen University</td>
+                    <td>2025 – 2029</td>
+                </tr>
+
+            </table>
+
+
+            <!-- EXPERIENCE -->
+
+            <h2>Experience & Leadership</h2>
+
+
+            <div class="experience-item">
+
+                <h3>AIRC Woxsen</h3>
+
+                <p class="role">AI Research Intern</p>
+
+                <p class="date">August 2026 – Present</p>
+
+                <ul>
+                    <li>
+                        Contributing to research-driven technology
+                        initiatives and software development.
+                    </li>
+
+                    <li>
+                        Working on LEAP, a university learning
+                        platform designed to support student learning
+                        and academic engagement.
+                    </li>
+
+                    <li>
+                        Contributing to the development and
+                        improvement of a platform serving
+                        1,000+ students.
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <div class="experience-item">
+
+                <h3>Entrepreneurship Cell, Woxsen</h3>
+
+                <p class="role">Tech Team Lead</p>
+
+                <p class="date">July 2026 – Present</p>
+
+                <ul>
+                    <li>
+                        Leading technical initiatives and
+                        development activities within the
+                        Entrepreneurship Cell.
+                    </li>
+
+                    <li>
+                        Built a scrollytelling-based website
+                        to improve the digital presence of
+                        the organization.
+                    </li>
+
+                    <li>
+                        Involved in technical recruitment,
+                        team coordination and project execution.
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <div class="experience-item">
+
+                <h3>Student Council, Woxsen University</h3>
+
+                <p class="role">Senior Executive</p>
+
+                <p class="date">October 2025 – March 2026</p>
+
+                <ul>
+                    <li>
+                        Progressed from Executive to Senior Executive.
+                    </li>
+
+                    <li>
+                        Contributed to student engagement,
+                        campus operations and organizational
+                        initiatives.
+                    </li>
+
+                    <li>
+                        Collaborated with different teams
+                        to support university activities.
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <!-- PROJECTS -->
+
+            <h2>Projects</h2>
+
+
+            <div class="project-item">
+
+                <h3>PRIora – Agentic AI Email Assistant</h3>
+
+                <ul>
+                    <li>
+                        Developing an AI-powered email assistant
+                        designed to intelligently prioritize
+                        and manage inbox workflows.
+                    </li>
+
+                    <li>
+                        Built using Next.js, TypeScript,
+                        Google Gemini, Gmail API, Prisma
+                        and PostgreSQL.
+                    </li>
+
+                    <li>
+                        Focuses on intelligent email management
+                        and productivity automation.
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <div class="project-item">
+
+                <h3>AALI OS – Personal Developer Portfolio</h3>
+
+                <ul>
+                    <li>
+                        Building a personal portfolio showcasing
+                        projects, technical experience and
+                        professional journey.
+                    </li>
+
+                    <li>
+                        Developed using Next.js, React,
+                        TypeScript and Tailwind CSS.
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <!-- OPEN SOURCE -->
+
+            <h2>Open Source Contributions</h2>
+
+            <div class="project-item">
+
+                <h3>featrs – Open Source Contributor</h3>
+
+                <ul>
+                    <li>
+                        Contributed to an open-source project
+                        through a merged pull request (#98).
+                    </li>
+
+                    <li>
+                        Worked on CyclicalEncoder validation
+                        improvements.
+                    </li>
+
+                    <li>
+                        Gained experience with collaborative
+                        development, Git workflows and
+                        open-source contribution practices.
+                    </li>
+                </ul>
+
+                <p>
+                    GitHub:
+                    <a href="https://github.com/aali2k7"
+                       target="_blank">
+                        View Contributions
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- LEADERSHIP -->
+
+            <h2>Leadership & Activities</h2>
+
+            <ul>
+
+                <li>
+                    <strong>E-Cell Woxsen:</strong>
+                    Leading technical initiatives and
+                    coordinating development activities.
+                </li>
+
+                <li>
+                    <strong>Student Council:</strong>
+                    Experience in student leadership,
+                    coordination and campus operations.
+                </li>
+
+                <li>
+                    <strong>Open Source:</strong>
+                    Active interest in contributing to
+                    collaborative software projects.
+                </li>
+
+            </ul>
+
+        </main>
+
+    </div>
+
+
+    <footer class="footer">
+
+        Md Aali Rahman | Computer Science & Engineering
+
+    </footer>
+
+</div>
+
+</body>
+</html>

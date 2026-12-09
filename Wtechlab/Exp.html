@@ -1,78 +1,354 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Resume - Md Aali Rahman</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Aali Rahman - Resume</title>
+    <style>
+        :root {
+            --primary: #8a2be2;
+            --primary-dark: #5f1da0;
+            --accent: #008080;
+            --text: #202124;
+            --muted: #5f6368;
+            --surface: #ffffff;
+            --border: #ded3ec;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            color: var(--text);
+            background: #f5f2f8;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+        }
+
+        .resume {
+            max-width: 1200px;
+            margin: 24px auto;
+            background: var(--surface);
+            box-shadow: 0 8px 30px rgba(95, 29, 160, 0.12);
+        }
+
+        #header {
+            min-height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            padding: 40px;
+            color: white;
+            background: var(--primary);
+            text-align: center;
+        }
+
+        .profile-photo {
+            width: 135px;
+            height: 135px;
+            flex: 0 0 135px;
+            display: grid;
+            place-items: center;
+            border: 3px solid white;
+            border-radius: 50%;
+            background: var(--primary-dark);
+            color: white;
+            font-size: 48px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        #header h1 {
+            margin: 0;
+            color: white;
+            font-family: Cambria, Georgia, "Times New Roman", serif;
+            font-size: clamp(36px, 6vw, 58px);
+            line-height: 1.1;
+        }
+
+        #header p {
+            margin: 12px 0 0;
+            color: white;
+            font-size: 18px;
+        }
+
+        #content {
+            display: grid;
+            grid-template-columns: minmax(220px, 28%) 1fr;
+            gap: 32px;
+            padding: 32px;
+        }
+
+        #left-content {
+            padding-right: 28px;
+            border-right: 3px solid var(--primary);
+        }
+
+        #right-content {
+            min-width: 0;
+        }
+
+        h2,
+        h3 {
+            color: var(--primary);
+        }
+
+        h2 {
+            margin: 0 0 12px;
+        }
+
+        h2:not(:first-child) {
+            margin-top: 28px;
+        }
+
+        a {
+            color: #0645ad;
+        }
+
+        a:hover {
+            text-decoration-thickness: 2px;
+        }
+
+        ul {
+            margin-top: 8px;
+            list-style-type: square;
+        }
+
+        b {
+            color: var(--accent);
+        }
+
+        .contact-details p,
+        #left-content p {
+            margin: 8px 0;
+            overflow-wrap: anywhere;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: left;
+            border: 1px solid var(--border);
+        }
+
+        th {
+            background: var(--primary);
+            color: white;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .skills table {
+            margin-top: 0;
+        }
+
+        @media (max-width: 760px) {
+            .resume {
+                margin: 0;
+            }
+
+            #header {
+                min-height: 0;
+                flex-direction: column;
+                gap: 18px;
+                padding: 32px 20px;
+            }
+
+            .profile-photo {
+                width: 110px;
+                height: 110px;
+                flex-basis: 110px;
+                font-size: 40px;
+            }
+
+            #content {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                padding: 24px 20px;
+            }
+
+            #left-content {
+                padding: 0 0 24px;
+                border-right: 0;
+                border-bottom: 3px solid var(--primary);
+            }
+
+            .skills {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .resume {
+                max-width: none;
+                margin: 0;
+                box-shadow: none;
+            }
+
+            #header {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            th {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
 </head>
 
 <body>
+    <main class="resume">
+        <header id="header">
+            <div class="profile-photo" role="img" aria-label="Md Aali Rahman initials">MAR</div>
+            <div>
+                <h1>Md Aali Rahman</h1>
+                <p>Student at Woxsen University</p>
+            </div>
+        </header>
 
-    <h1>Md Aali Rahman</h1>
-    <p>
-        Hyderabad, India | +91 9608330799 | aalirnc@gmail.com<br>
-        Target Roles: Software Engineering Intern &bull; AI/ML Intern
-    </p>
+        <div id="content">
+            <aside id="left-content">
+                <section>
+                    <h2>Contact</h2>
+                    <div class="contact-details">
+                        <p>Email: <a href="mailto:aalirnc@gmail.com">aalirnc@gmail.com</a></p>
+                        <p>Phone: <a href="tel:+919608330799">+91 9608330799</a></p>
+                        <p>LinkedIn:
+                            <a href="https://in.linkedin.com/in/aalirahman" target="_blank" rel="noopener noreferrer">
+                                View profile
+                            </a>
+                        </p>
+                    </div>
+                </section>
 
-    <hr>
+                <section>
+                    <h2>Languages</h2>
+                    <ul>
+                        <li>Hindi</li>
+                        <li>English</li>
+                        <li>Currently learning Japanese</li>
+                    </ul>
+                </section>
+            </aside>
 
-    <h2>Summary</h2>
-    <p>
-        B.Tech Computer Science Engineering (AI & ML) student at Woxsen University with experience in full-stack web
-        development (React/Next.js), AI research, and technical leadership.
-    </p>
+            <article id="right-content">
+                <section>
+                    <h2>Career Objective</h2>
+                    <p>I am an engineering student at Woxsen University. As a B.Tech student majoring in Computer Science
+                        and Engineering, I am passionate about exploring the dynamic and ever-evolving field of
+                        technology. My academic coursework has provided me with a strong foundation in core computer
+                        science concepts, programming languages, and problem-solving skills.</p>
+                </section>
 
-    <hr>
+                <section>
+                    <h2>Education</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Education</th>
+                                <th scope="col">Details</th>
+                                <th scope="col">Grade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>B.Tech (Computer Science)</td>
+                                <td>Woxsen University, 2022-2026</td>
+                                <td>First-year CGPA: 3.47/4</td>
+                            </tr>
+                            <tr>
+                                <td>Intermediate</td>
+                                <td>St. Xavier's School</td>
+                                <td>85%</td>
+                            </tr>
+                            <tr>
+                                <td>Secondary Schooling</td>
+                                <td>St. Xavier's School</td>
+                                <td>10 CGPA</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
 
-    <h2>Education</h2>
-    <p>
-        <b>Woxsen University, Hyderabad</b><br>
-        B.Tech, Computer Science Engineering (AI & ML) | Batch 2029
-    </p>
+                <section>
+                    <h2>Skills</h2>
+                    <div class="skills">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Technical</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>HTML</td></tr>
+                                <tr><td>CSS</td></tr>
+                                <tr><td>JavaScript</td></tr>
+                                <tr><td>Java</td></tr>
+                                <tr><td>Python</td></tr>
+                                <tr><td>MySQL</td></tr>
+                                <tr><td>MongoDB</td></tr>
+                            </tbody>
+                        </table>
 
-    <hr>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Non-Technical</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Quick Learner</td></tr>
+                                <tr><td>Adaptability</td></tr>
+                                <tr><td>Hardworking</td></tr>
+                                <tr><td>Leadership</td></tr>
+                                <tr><td>Communication</td></tr>
+                                <tr><td>Team-work</td></tr>
+                                <tr><td>Presentation</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
 
-    <h2>Experience</h2>
-    <p><b>Technical & Consulting Executive</b> &ndash; ISCB, Woxsen University (Sep 2026 – Present)</p>
-    <ul>
-        <li>Contribute to digital solutions and technology-driven consulting initiatives.</li>
-    </ul>
-
-    <p><b>AI Research Intern</b> &ndash; AI Research Centre (AIRC) (Aug 2026 – Present)</p>
-    <ul>
-        <li>Work on Woxsen Leap learning platform used by 1,000+ students.</li>
-        <li>Conduct prototyping with LLMs and generative AI.</li>
-    </ul>
-
-    <p><b>Team Lead</b> &ndash; Entrepreneurship Cell (E-Cell) (Jul 2026 – Present)</p>
-    <ul>
-        <li>Lead technical execution and manage digital infrastructure.</li>
-    </ul>
-
-    <hr>
-
-    <h2>Projects</h2>
-    <p><b>RiseInRise Platform</b> (Next.js, React, Hostinger)</p>
-    <ul>
-        <li>Architected and deployed a production web platform with routing and state management.</li>
-    </ul>
-
-    <hr>
-
-    <h2>Technical Skills</h2>
-    <ul>
-        <li><b>Languages:</b> Python, Java, JavaScript, TypeScript, C++, SQL</li>
-        <li><b>Web:</b> HTML, CSS, React, Next.js, Node.js</li>
-        <li><b>Tools & Databases:</b> Git, GitHub, VS Code, PostgreSQL, MySQL</li>
-    </ul>
-
-    <hr>
-
-    <h2>Certifications</h2>
-    <ul>
-        <li>Artificial Intelligence Essentials V2 (Coursera)</li>
-        <li>Getting Started with Git and GitHub (IBM/Coursera)</li>
-    </ul>
-
+                <section>
+                    <h2>Projects</h2>
+                    <h3>Personal Projects</h3>
+                    <ul>
+                        <li>
+                            Static travel and tourism website named Open Horizon Travel
+                            <ol>
+                                <li>Technical skills: HTML, CSS, JavaScript, and Anvil for backend.
+                                    <a href="https://openhorizontravel.netlify.app/" target="_blank"
+                                        rel="noopener noreferrer">View project</a>
+                                </li>
+                                <li>Led a five-member team</li>
+                            </ol>
+                        </li>
+                        <li>Built this resume using HTML and CSS</li>
+                    </ul>
+                </section>
+            </article>
+        </div>
+    </main>
 </body>
 
 </html>
