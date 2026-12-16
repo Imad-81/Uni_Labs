@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<students>
+
+    <student>
+        <id>101</id>
+        <name>Rahul</name>
+        <branch>CSE</branch>
+        <semester>5</semester>
+    </student>
+
+    <student>
+        <id>102</id>
+        <name>Priya</name>
+        <branch>ECE</branch>
+        <semester>3</semester>
+    </student>
+
+    <student>
+        <id>103</id>
+        <name>Amit</name>
+        <branch>IT</branch>
+        <semester>7</semester>
+    </student>
+
+</students>
